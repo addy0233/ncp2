@@ -1,0 +1,4 @@
+-- Placeholder (Day 2+)
+-- We will add Supabase tables for:
+-- profiles (username)
+-- addresses (network + address)
